@@ -575,8 +575,8 @@ I welcome applications from motivated graduate students interested in computer v
 </div>
 
 <div class="academic-group" markdown="1">
-<h3>Young Editorial Board Member</h3>
-
+<h3>Associate Editor or Young Editorial Board Member</h3>
+- Applied Intelligence
 - Journal of Intelligent Computing and Networking
 
 <h3 class="journal-reviewer-heading">Journal Reviewer</h3>
